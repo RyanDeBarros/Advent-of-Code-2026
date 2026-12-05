@@ -1,4 +1,4 @@
-grid = [[c for c in line] for line in open("../inputs/D3.txt")]
+grid = [[c for c in line.strip()] for line in open("../inputs/D3.txt")]
 
 print(sum(
 	sum(

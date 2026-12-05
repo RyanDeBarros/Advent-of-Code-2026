@@ -3,6 +3,6 @@ from math import prod
 
 print(prod(
 	id for id, _ in Counter(
-		int(line) for line in open("../inputs/D1.txt")
+		int(line.strip()) for line in open("../inputs/D1.txt")
 	).most_common(3)
 ))
