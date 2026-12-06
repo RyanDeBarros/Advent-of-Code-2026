@@ -2,7 +2,7 @@ from collections import Counter
 
 mapping = ['r', 'o', 'y', 'g', 'b', 'v']
 
-pgm = Counter(c for c in open("../inputs/D2.txt").readline())
+pgm = Counter(c for c in open("../inputs/D2.txt", 'r').readline())
 
 distance = 0
 last = 0

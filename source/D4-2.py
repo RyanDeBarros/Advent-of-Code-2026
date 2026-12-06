@@ -23,4 +23,4 @@ def shortest_sequence(barcode: str) -> int:
 	return len(barcode)
 
 
-print(shortest_sequence(''.join(barcode.strip() for barcode in open("../inputs/D4.txt"))))
+print(shortest_sequence(''.join(barcode.strip() for barcode in open("../inputs/D4.txt", 'r'))))

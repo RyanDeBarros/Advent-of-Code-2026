@@ -61,7 +61,7 @@ def parse_commands(string: str) -> list:
 	return commands
 
 
-commands = parse_commands(open("../inputs/D5.txt").readline())
+commands = parse_commands(open("../inputs/D5.txt", 'r').readline())
 outputs = {0}
 
 for starting_command in commands:

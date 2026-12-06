@@ -64,7 +64,7 @@ def parse_commands(string: str) -> list:
 	return commands
 
 
-commands = parse_commands(open("../inputs/D5.txt").readline())
+commands = parse_commands(open("../inputs/D5.txt", 'r').readline())
 outputs = set()
 for i in range(4):
 	for combo in product(commands, repeat=i):
