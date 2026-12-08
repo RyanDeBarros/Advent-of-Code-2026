@@ -8,8 +8,8 @@ def resolve_hint(name: str) -> tuple[int, int]:
 	if name in cache:
 		return cache[name]
 	else:
-		(x, y) = hints[name].pos()
-		cache[name] = (x, y)
+		x, y = hints[name].pos()
+		cache[name] = x, y
 		return x, y
 
 
