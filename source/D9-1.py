@@ -102,8 +102,6 @@ def connection_char(connected: tuple[ConnectState, ...]) -> tuple[str, bool]:
 
 
 def resolve(i: int, j: int) -> bool:
-	global grid
-
 	if grid[j][i] != '.':
 		return True
 
